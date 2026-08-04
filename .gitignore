@@ -1,0 +1,8 @@
+.claude/
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.env
+chroma_db/
+README-todo.md

@@ -1,0 +1,9 @@
+openai
+fastapi
+uvicorn[standard]
+chromadb
+gradio
+pymupdf
+pandas
+python-dotenv
+sentence-transformers
